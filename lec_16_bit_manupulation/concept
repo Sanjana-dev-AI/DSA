@@ -1,0 +1,14 @@
+bit-wisw operator:
+1. binary AND &
+2.binary OR |
+3. binary XOR ^
+4.binary one's complement ~
+5.binary left shift <<
+6.binary right shift >>
+*****************************************************
+
+
+fast exponentiation:
+1. a pow N
+2. 3 pow 5
+3. 5 pow 3
