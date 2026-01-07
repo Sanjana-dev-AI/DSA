@@ -7,6 +7,7 @@ This repository contains my **Data Structures & Algorithms (DSA)** practice focu
 ## Progress Summary
  **Total Problems Solved:** 44+  
  **Topic:** 
+<<<<<<< HEAD
  - 1.Strings 
  - 2.Bit_Manupulation
  - 3.class &object
@@ -28,6 +29,29 @@ This repository contains my **Data Structures & Algorithms (DSA)** practice focu
 - Print all consonants from a char array, then display the array and a string
 - Print elements at even indices from a char array with their    positions
 ---
+=======
+ 1.Strings 
+ 2.Bit_Manupulation
+ 3.class &object
+ **Language:** Java  
+
+---
+## Problems Covered
+1.String(12)
+- concatnation
+- max_string
+- palidrom
+- path
+- find the length of string bwt two no
+- index find out of string
+- length find out of string
+- print the String
+- Print last element of a char array 
+- Print middle element of a char array, the array, and a string.
+- Print all consonants from a char array, then display the array and a string
+- Print elements at even indices from a char array with their    positions
+---
+>>>>>>> b662f30 (Added new feature / updated code)
 2.Bit_Manupulation(16)
 - Perform bitwise AND on two integers and print the result
 - Count and print the number of 1s in the binary representation of an integer using bitwise operations.
@@ -63,6 +87,7 @@ This repository contains my **Data Structures & Algorithms (DSA)** practice focu
 - Demonstrate static keyword in Java for variables shared across all objects of a class.
 - Demonstrate super keyword in Java to access parent class properties and constructor.
 - Question_17 (9 mcq )
+<<<<<<< HEAD
 >>>>>>> b662f30 (Added new feature / updated code)
 ---
 <<<<<<< HEAD
@@ -86,6 +111,11 @@ This repository contains my **Data Structures & Algorithms (DSA)** practice focu
 
 ## 🎯 Goal
 >>>>>>> 4e53cad (Added new feature / updated code)
+=======
+---
+
+##  Goal
+>>>>>>> b662f30 (Added new feature / updated code)
 To build strong fundamentals in **String manipulation** for:
 - DSA preparation  
 - College exams  
@@ -102,6 +132,7 @@ To build strong fundamentals in **String manipulation** for:
 
 ## 📌 Author
 <<<<<<< HEAD
+<<<<<<< HEAD
  **Sanjana chauhan**  
  B.Tech (IT) – DSA Practice  
 
@@ -111,4 +142,11 @@ To build strong fundamentals in **String manipulation** for:
 >>>>>>> 4e53cad (Added new feature / updated code)
 
 ---
+=======
+ **Sanjana chauhan**  
+ B.Tech (IT) – DSA Practice  
+
+---
+
+>>>>>>> b662f30 (Added new feature / updated code)
  If you find this useful, don’t forget to **star** the repository!
