@@ -1,57 +1,72 @@
-# 📘 DSA – String Problems (Java)
+#  DSA – String Problems (Java)
 
 This repository contains my **Data Structures & Algorithms (DSA)** practice focused on **String problems in Java**.
 
 ---
 
-## 📊 Progress Summary
-✅ **Total Problems Solved:** 15+  
-📂 **Topic:** Strings  
-💻 **Language:** Java  
-
+## Progress Summary
+ **Total Problems Solved:** 44+  
+ **Topic:** 
+ - 1.Strings 
+ - 2.Bit_Manupulation
+ - 3.class &object
+ ---
+ **Language:** Java  
+=======
+## Problems Covered
+1.String(12)
+- concatnation
+- max_string
+- palidrom
+- path
+- find the length of string bwt two no
+- index find out of string
+- length find out of string
+- print the String
+- Print last element of a char array 
+- Print middle element of a char array, the array, and a string.
+- Print all consonants from a char array, then display the array and a string
+- Print elements at even indices from a char array with their    positions
+---
+2.Bit_Manupulation(16)
+- Perform bitwise AND on two integers and print the result
+- Count and print the number of 1s in the binary representation of an integer using bitwise operations.
+- Clear bits from index i to j (inclusive) in an integer using bitwise operations.
+- Clear the ith bit of a number using bitwise operations.
+- Clear the last k bits of a number using bitwise operations.
+- Check if a number is even or odd using bitwise AND.
+- Compute a^n (fast exponentiation) using bitwise operations.
+- Get the ith bit of a number using bitwise operations.
+- Perform left shift operation on an integer and print the result.
+- Find the one's complement of a number using ~ operator.
+- Perform bitwise OR on two integers and print the result.
+- Check if a number is a power of 2 using bitwise operations.
+- Perform right shift on an integer using >> operator.
+- Set the ith bit of a number using bitwise OR.
+- Update the ith bit of a number to 0 or 1 using bitwise operations.
+- Perform bitwise XOR on two integers and print the result.
+---
+3.Class &Object(16)
+- Demonstrate abstraction in Java using abstract classes, showing abstract and non-abstract methods, constructors, and inheritance.
+- Demonstrate classes, objects, and access modifiers in Java
+- Demonstrate default and parameterized constructors to initialize objects in Java
+- Demonstrate copy constructors in Java (shallow copy vs deep copy) using a Student class.
+- Demonstrate a deep copy constructor in Java to create independent object copies.
+- Demonstrate user-defined destructor behavior in Java, since Java does not have built-in destructors.
+- Demonstrate inheritance in Java
+- Demonstrate hybrid inheritance in Java combining multilevel and hierarchical inheritance.
+- Demonstrate single-level inheritance in Java
+- Demonstrate interface in Java to achieve total abstraction and multiple inheritance.
+- Demonstrate multilevel inheritance in Java
+- Demonstrate polymorphism in Java:
+- Demonstrate getters and setters in Java
+- Demonstrate static keyword in Java for variables shared across all objects of a class.
+- Demonstrate super keyword in Java to access parent class properties and constructor.
+- Question_17 (9 mcq )
+>>>>>>> b662f30 (Added new feature / updated code)
 ---
 
-## 📁 Folder Structure
-
-DSA/
-├── lec_15_string/
-│   ├── Concatenation.java
-│   ├── Input.java
-│   ├── Max_str.java
-│   ├── Palidrom.java
-│   ├── Palindrom_str.java
-│   ├── Path.java
-│   ├── Str_fun_com.java
-│   ├── Str_index.java
-│   ├── Str_len.java
-│   ├── String.java
-│   ├── String2.java
-│   ├── String3.java
-│   ├── String4.java
-│   ├── String5.java
-│   ├── String6.java
-│   ├── Strings.java
-│   ├── Strings1.java
-│   └── Substr.java
-
----
-
-## 🧠 Problems Covered
-
-- String Input & Output
-- String Length
-- String Indexing
-- String Concatenation
-- Palindrome Check
-- Maximum String
-- Substring
-- String Functions
-- Path Handling using String
-- Multiple String Practice Programs
-
----
-
-## 🎯 Goal
+##  Goal
 To build strong fundamentals in **String manipulation** for:
 - DSA preparation  
 - College exams  
@@ -59,7 +74,7 @@ To build strong fundamentals in **String manipulation** for:
 
 ---
 
-## 🚀 How to Use
+##  How to Use
 1. Clone the repository  
 2. Open in VS Code / IntelliJ  
 3. Run `.java` files individually  
@@ -67,9 +82,9 @@ To build strong fundamentals in **String manipulation** for:
 ---
 
 ## 📌 Author
-👩‍💻 **Akash Raj**  
-📚 B.Tech (IT) – DSA Practice  
+ **Sanjana chauhan**  
+ B.Tech (IT) – DSA Practice  
+
 
 ---
-
-⭐ If you find this useful, don’t forget to **star** the repository!
+ If you find this useful, don’t forget to **star** the repository!
