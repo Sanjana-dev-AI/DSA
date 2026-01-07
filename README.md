@@ -65,8 +65,27 @@ This repository contains my **Data Structures & Algorithms (DSA)** practice focu
 - Question_17 (9 mcq )
 >>>>>>> b662f30 (Added new feature / updated code)
 ---
+<<<<<<< HEAD
 
 ##  Goal
+=======
+## 🧠 Problems Covered
+
+- String Input & Output
+- String Length
+- String Indexing
+- String Concatenation
+- Palindrome Check
+- Maximum String
+- Substring
+- String Functions
+- Path Handling using String
+- Multiple String Practice Programs
+
+---
+
+## 🎯 Goal
+>>>>>>> 4e53cad (Added new feature / updated code)
 To build strong fundamentals in **String manipulation** for:
 - DSA preparation  
 - College exams  
@@ -82,9 +101,14 @@ To build strong fundamentals in **String manipulation** for:
 ---
 
 ## 📌 Author
+<<<<<<< HEAD
  **Sanjana chauhan**  
  B.Tech (IT) – DSA Practice  
 
+=======
+👩‍💻 **Sanjana chauhan**  
+📚 B.Tech (IT) – DSA Practice  
+>>>>>>> 4e53cad (Added new feature / updated code)
 
 ---
  If you find this useful, don’t forget to **star** the repository!
