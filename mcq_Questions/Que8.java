@@ -1,0 +1,15 @@
+// which line has error
+class Que8{
+  public static void main(String args[]){
+    Test t=new Test();
+    t.set_marks(98);
+    System.out.print(Test.marks); 
+
+  }
+}
+class Test{
+  static int marks;
+  void set_marks(int marks){
+    this.marks=marks;
+  }
+}
