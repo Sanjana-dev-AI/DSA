@@ -162,7 +162,14 @@ To build strong fundamentals in **String manipulation** for:
 - print the increasing no
 - print the decreasing no
 - print factorial no
-- 
+- print the fibanicy no
+- check if a given aaray is sorted or not
+- WAP to find the first occcurance of an element in an aaray
+- WAP to find the last occcurance of an element in an aaray
+- Print power
+- Tiling Problem
+
+
 
 
 
