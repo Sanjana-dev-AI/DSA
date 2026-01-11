@@ -167,10 +167,18 @@ To build strong fundamentals in **String manipulation** for:
 - WAP to find the first occcurance of an element in an aaray
 - WAP to find the last occcurance of an element in an aaray
 - Print power
-- Tiling Problem
+- Tiling Problem:given a "2 x n" floor and tiles of size " 2 x 1",count the number of ways to title the given floor using the 2 x 1 tiles (a tile can either be placed horizontally or vertically.)
+- Remove Duplicates in a string(a to z)
+- Friend Pairing problem: given  n friends each one can remain single or can be paired up with some other friend Each Friend can be paired only once. find out the total number of way in which friends can remain single or can be paired up
+- Binary String Problem: print all binary Strings of size N without Consecutive ones.
 
 
-
+---
+5.Divide and Conquer
+- sort the element using merge sort
+- sort the element using  quick sort
+- Search in rotated Sorted Array: 
+---
 
 
 ##  Goal
