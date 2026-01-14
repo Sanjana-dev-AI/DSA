@@ -1,4 +1,4 @@
-#  DSA – String Problems (Java)
+#  DSA – with (Java)
 
 This repository contains my **Data Structures & Algorithms (DSA)** practice focused on **String problems in Java**.
 
@@ -6,11 +6,12 @@ This repository contains my **Data Structures & Algorithms (DSA)** practice focu
 
 ## Progress Summary
  **Total Problems Solved:** 44+  
- **Topic:** 
-<<<<<<< HEAD
+---
+
  - 1.Strings 
  - 2.Bit_Manupulation
  - 3.class &object
+ - 4.recurtion
  ---
  **Language:** Java  
 =======
@@ -29,6 +30,7 @@ This repository contains my **Data Structures & Algorithms (DSA)** practice focu
 - Print all consonants from a char array, then display the array and a string
 - Print elements at even indices from a char array with their    positions
 ---
+<<<<<<< HEAD
 =======
  1.Strings 
  2.Bit_Manupulation
@@ -117,6 +119,55 @@ This repository contains my **Data Structures & Algorithms (DSA)** practice focu
 ##  Goal
 >>>>>>> b662f30 (Added new feature / updated code)
 To build strong fundamentals in **String manipulation** for:
+=======
+2.Bit_Manupulation(16)
+- Perform bitwise AND on two integers and print the result
+- Count and print the number of 1s in the binary representation of an integer using bitwise operations.
+- Clear bits from index i to j (inclusive) in an integer using bitwise operations.
+- Clear the ith bit of a number using bitwise operations.
+- Clear the last k bits of a number using bitwise operations.
+- Check if a number is even or odd using bitwise AND.
+- Compute a^n (fast exponentiation) using bitwise operations.
+- Get the ith bit of a number using bitwise operations.
+- Perform left shift operation on an integer and print the result.
+- Find the one's complement of a number using ~ operator.
+- Perform bitwise OR on two integers and print the result.
+- Check if a number is a power of 2 using bitwise operations.
+- Perform right shift on an integer using >> operator.
+- Set the ith bit of a number using bitwise OR.
+- Update the ith bit of a number to 0 or 1 using bitwise operations.
+- Perform bitwise XOR on two integers and print the result.
+---
+3.Class &Object(16)
+- Demonstrate abstraction in Java using abstract classes, showing abstract and non-abstract methods, constructors, and inheritance.
+- Demonstrate classes, objects, and access modifiers in Java
+- Demonstrate default and parameterized constructors to initialize objects in Java
+- Demonstrate copy constructors in Java (shallow copy vs deep copy) using a Student class.
+- Demonstrate a deep copy constructor in Java to create independent object copies.
+- Demonstrate user-defined destructor behavior in Java, since Java does not have built-in destructors.
+- Demonstrate inheritance in Java
+- Demonstrate hybrid inheritance in Java combining multilevel and hierarchical inheritance.
+- Demonstrate single-level inheritance in Java
+- Demonstrate interface in Java to achieve total abstraction and multiple inheritance.
+- Demonstrate multilevel inheritance in Java
+- Demonstrate polymorphism in Java:
+- Demonstrate getters and setters in Java
+- Demonstrate static keyword in Java for variables shared across all objects of a class.
+- Demonstrate super keyword in Java to access parent class properties and constructor.
+- Question_17 (9 mcq )
+
+---
+
+4.Recurtion()
+- print the increasing no
+- print the decreasing no
+- print factorial no
+- 
+
+
+
+##  Goal
+>>>>>>> 574e315 (Added new feature / updated code)
 - DSA preparation  
 - College exams  
 - Coding interviews  
@@ -131,6 +182,7 @@ To build strong fundamentals in **String manipulation** for:
 ---
 
 ## 📌 Author
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
  **Sanjana chauhan**  
@@ -150,3 +202,9 @@ To build strong fundamentals in **String manipulation** for:
 
 >>>>>>> b662f30 (Added new feature / updated code)
  If you find this useful, don’t forget to **star** the repository!
+=======
+ **Sanjana **  
+ B.Tech (IT) – DSA Practice  
+ ---
+  If you find this useful, don’t forget to **star** the repository!
+>>>>>>> 574e315 (Added new feature / updated code)
