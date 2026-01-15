@@ -1,0 +1,199 @@
+big O Notation: upper bound(worst case)
+it menas if any algorithum have O(n²) then in that case alago rum different different time complexity---
+like:
+o(1)
+O(n)
+O(logn)
+O(nlogn)
+O(n²)
+but  not O(n³)
+
+
+
+
+****************************
+how can find the time complexity of any algo: in this condithin we are find the time complexity with the help of  (relation between time and input size=function) it means find the function 
+then afetr-
+1. ignore constant 
+2. largest term
+
+EXample:T(n) = an² + an + c
+        T(n) = n² + n + 1
+        Largest term = n²
+Time Complexity = O(n²) ANS
+
+
+
+***************************************
+A. constant &basic cases:
+
+| Code Pattern | Example     | Big-O |
+| ------------ | ----------- | ----- |
+| Constant     | `x=a+b;`    | O(1)  |
+| If only      | `if(x>0)`   | O(1)  |
+| If-else      | `if/else`   | O(1)  |
+| Switch       | `switch(x)` | O(1)  |
+| Return       | `return x;` | O(1)  |
+| Assignment   | `a=b;`      | O(1)  |
+| Comparison   | `a>b`       | O(1)  |
+
+ B. SINGLE LOOP VARIATIONS
+
+
+ | Code Pattern         | Example            | Big-O |
+| -------------------- | ------------------ | ----- |
+| for n                | `for(i=0;i<n;i++)` | O(n)  |
+| while n              | `while(n--)`       | O(n)  |
+| do-while n           | `do{}while(i<n)`   | O(n)  |
+| for n/2              | `i<n/2`            | O(n)  |
+| for 2n               | `i<2*n`            | O(n)  |
+| for n+5              | `i<n+5`            | O(n)  |
+| reverse loop         | `i=n;i>0;i--`      | O(n)  |
+| array traversal      | `for arr`          | O(n)  |
+| linked list traverse | `while(node)`      | O(n)  |
+
+C. MULTIPLE SEQUENTIAL LOOPS (ADD RULE)
+
+| Pattern       | Example         | Big-O    |
+| ------------- | --------------- | -------- |
+| n + n         | 2 loops         | O(n)     |
+| n + m         | 2 arrays        | O(n+m)   |
+| n + n²        | linear + nested | O(n²)    |
+| n + log n     | loop + log      | O(n)     |
+| log n + log n | 2 logs          | O(log n) |
+| n + 100       | constant add    | O(n)     |
+
+
+D. DOUBLE NESTED LOOPS
+
+| Pattern     | Example    | Big-O |
+| ----------- | ---------- | ----- |
+| n × n       | matrix     | O(n²) |
+| n × m       | 2D array   | O(nm) |
+| n × n/2     | half loop  | O(n²) |
+| n × (n−1)   | nested     | O(n²) |
+| i<j         | triangular | O(n²) |
+| j<i         | triangular | O(n²) |
+| even nested | step+=2    | O(n²) |
+
+
+E. TRIPLE & MULTI-NESTED
+
+| Pattern       | Example | Big-O       |
+| ------------- | ------- | ----------- |
+| n³            | 3 loops | O(n³)       |
+| n² × m        | mixed   | O(n²m)      |
+| n × n × log n | nested  | O(n² log n) |
+| 4 nested      | n⁴      | O(n⁴)       |
+| k nested      | nᵏ      | O(nᵏ)       |
+
+
+F. LOGARITHMIC LOOPS
+
+| Pattern         | Example  | Big-O    |
+| --------------- | -------- | -------- |
+| i*=2            | doubling | O(log n) |
+| i/=2            | halving  | O(log n) |
+| i*=3            | triple   | O(log n) |
+| binary search   | divide   | O(log n) |
+| while(n>1) n/=2 | log      | O(log n) |
+
+G. LOOP + LOG (N LOG N FAMILY)
+
+| Pattern   | Example | Big-O      |
+| --------- | ------- | ---------- |
+| n × log n | nested  | O(n log n) |
+| log n × n | same    | O(n log n) |
+| n log²n   | 2 logs  | O(n log²n) |
+| n × log m | mixed   | O(n log m) |
+
+
+H. RECURSION CASES
+
+| Recurrence     | Meaning     | Big-O      |
+| -------------- | ----------- | ---------- |
+| T(n)=T(n−1)+1  | linear      | O(n)       |
+| T(n)=T(n−1)+n  | summation   | O(n²)      |
+| T(n)=T(n/2)+1  | divide      | O(log n)   |
+| T(n)=2T(n/2)+n | merge sort  | O(n log n) |
+| T(n)=2T(n/2)+1 | binary tree | O(n)       |
+| T(n)=3T(n/2)   | branching   | O(n^1.58)  |
+
+
+I. EXPONENTIAL CASES
+
+| Pattern         | Example   | Big-O |
+| --------------- | --------- | ----- |
+| Fibonacci naive | recursion | O(2ⁿ) |
+| subsets         | power set | O(2ⁿ) |
+| bitmask         | subsets   | O(2ⁿ) |
+| coin recursion  | brute     | O(2ⁿ) |
+
+
+J. FACTORIAL CASES
+
+| Pattern       | Example      | Big-O |
+| ------------- | ------------ | ----- |
+| permutations  | all orders   | O(n!) |
+| TSP brute     | salesman     | O(n!) |
+| N-Queen brute | backtracking | O(n!) |
+
+K. GRAPH ALGORITHMS
+
+| Algorithm      | Pattern   | Big-O      |
+| -------------- | --------- | ---------- |
+| BFS            | traversal | O(V+E)     |
+| DFS            | traversal | O(V+E)     |
+| Dijkstra       | heap      | O(E log V) |
+| Floyd-Warshall | 3 loops   | O(n³)      |
+
+L. SORTING SUMMARY
+
+| Algorithm | Best       | Worst      |
+| --------- | ---------- | ---------- |
+| Bubble    | O(n)       | O(n²)      |
+| Selection | O(n²)      | O(n²)      |
+| Insertion | O(n)       | O(n²)      |
+| Merge     | O(n log n) | O(n log n) |
+| Quick     | O(n log n) | O(n²)      |
+| Heap      | O(n log n) | O(n log n) |
+
+
+
+
+| Algorithm / Problem                | Approach / Type             | Time Complexity  | Space Complexity | Notes / Remarks                |
+| ---------------------------------- | --------------------------- | ---------------- | ---------------- | ------------------------------ |
+| **Kruskal's MST**                  | Greedy + Sorting edges      | O(E log E)       | O(V + E)         | Uses Union-Find / Disjoint Set |
+| **Prim's MST**                     | Greedy + Min Heap           | O(E + V log V)   | O(V² or V+E)     | Efficient for dense graphs     |
+| **Dijkstra**                       | Single-source shortest path | O(E + V log V)   | O(V + E)         | With Min Heap                  |
+| **Bellman-Ford**                   | Single-source shortest path | O(V × E)         | O(V)             | Handles negative weights       |
+| **Floyd-Warshall**                 | All-pairs shortest path     | O(V³)            | O(V²)            | Dynamic Programming            |
+| **Sieve of Eratosthenes**          | Prime numbers               | O(n log log n)   | O(n)             | Efficient for large n          |
+| **Trial Division (Primes)**        | Naive                       | O(√n × n)        | O(1)             | Simple check per number        |
+| **Merge Sort**                     | Divide & Conquer            | O(n log n)       | O(n)             | Stable sort                    |
+| **Quick Sort (Avg)**               | Divide & Conquer            | O(n log n)       | O(log n)         | Worst O(n²)                    |
+| **Heap Sort**                      | Heap + Sorting              | O(n log n)       | O(1)             | Not stable                     |
+| **DFS / BFS**                      | Graph traversal             | O(V + E)         | O(V)             | Visits all nodes & edges       |
+| **Topological Sort**               | DAG                         | O(V + E)         | O(V)             | Uses DFS / Kahn’s algorithm    |
+| **Binary Search**                  | Sorted array                | O(log n)         | O(1)             | Divide & conquer               |
+| **Linear Search**                  | Array                       | O(n)             | O(1)             | Simple scan                    |
+| **Naive Matrix Multiplication**    | 2D array                    | O(n³)            | O(n²)            | Triple nested loops            |
+| **Strassen Matrix Multiplication** | Divide & Conquer            | O(n^2.807)       | O(n²)            | Faster than naive              |
+| **Fibonacci Recursive**            | Naive recursion             | O(2ⁿ)            | O(n)             | Exponential time               |
+| **Fibonacci DP / Memo**            | DP / Recursion              | O(n)             | O(n)             | Optimized                      |
+| **N-Queens (Backtracking)**        | Backtracking                | O(n!)            | O(n²)            | Explore all possibilities      |
+| **Knapsack 0/1 (DP)**              | DP                          | O(n × W)         | O(n × W)         | n=items, W=capacity            |
+| **Prim / Kruskal comparison**      | Dense vs Sparse             | Depends on graph | Depends          | Choose accordingly             |
+| **Union-Find / DSU**               | For connectivity            | O(α(n)) per op   | O(n)             | Very fast practically          |
+-
+
+
+
+
+**************************************
+f(n)=O(g(n))
+
+
+
+**********************************
+Big O notation means we always try to find worst case complexity

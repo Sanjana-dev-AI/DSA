@@ -1,0 +1,50 @@
+complexity is define as relation between input size and time and space complexity are known as complexity
+
+complexity is  not actual time taken 
+complexity is tells relationship or function
+
+
+Time complexity:it is tells if we can increase the input size then that program howmuch taken time for run
+
+
+Space complexity:Space Complexity tells how much extra memory an algorithm uses. 
+
+we can find the value of timecomplexity in two way
+1.experimental analysis: in this condition draw the graph on the basis of input size and it respective time
+
+2.theoritical analysis:
+Example:linear search
+
+
+Time
+ ↑
+ |                          *(complexity)
+ |                     *
+ |                *
+ |           *
+ |      *
+ | *
+ |__________________________________→ n (Input Size)
+   0   1   2   3   4   5   6   7
+
+
+y=an+c  where a is slop ,n is input size and c is constant
+
+now TC =o(n)
+
+searching for sorted element
+
+Time
+ ↑
+ |                          
+ |                     
+ |                
+ |           
+ |      
+ | *  *   *   *  *   *    *    *  (y=constant)
+ |__________________________________→ n (Input Size)
+   0   1   2   3   4   5   6   7
+
+
+   Tc=O(1)
+

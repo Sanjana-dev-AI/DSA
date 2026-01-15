@@ -1,0 +1,18 @@
+for(int i=0; i<n;i++)
+{
+  // some content work
+  // is done in this loop
+}
+where n=input size
+
+solution:
+i=0
+i=1
+i=2
+i=3
+...
+n-i  par loop break and nk opration perform
+
+now i=nk
+k is constant then k egnore
+now time complexity= O(n)

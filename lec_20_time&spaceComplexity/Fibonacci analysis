@@ -1,0 +1,19 @@
+public class Fibonacci{
+  static int fib (int n)
+  {
+    if(n==0|| n==1)
+    {
+      return n;
+    }
+    return fib(n-1)+fib(n-2);(divide and conquer)
+  }
+}
+ T(n)= T(n-1)+T(n-2)
+ T(n-1)=T(n-2)+T(n-3)
+ .
+ .
+ T(2)=T(1)+T(0)
+
+
+ time complexity
+TC= 2pow n

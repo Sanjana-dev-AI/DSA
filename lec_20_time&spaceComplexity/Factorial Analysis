@@ -1,0 +1,25 @@
+Recursive algorithms:there are two type
+1. in this condition working occurse linearly
+like:f(n)=[]+f(n-1)
+2. dived and conquer
+
+1.total work done =(no of call* work in each call)
+
+2.Recurrence Equation
+
+* Space complexity=(max depth*memory in each call)
+
+**************************************
+Recursion in Factorial:
+public static int fact(int n)
+{
+  if(n==0)
+  {
+    return 1;
+  }
+  return n*fact(n-1);
+}
+*************************
+time complexity=O(n)
+space complexity=O(n)
+

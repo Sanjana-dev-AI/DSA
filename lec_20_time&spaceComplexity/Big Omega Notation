@@ -1,0 +1,10 @@
+Big Omega Notatio: it is represent the timecomplexity and in this condition it is occurse lower bound(best time complexity)
+
+
+EXAMPLE:it menas if any algorithum have O(n²) then in that case alago rum different different time complexity---
+like:
+O(n²)
+O(n³)
+but not run in 
+O(n)
+O(1)

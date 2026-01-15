@@ -1,0 +1,12 @@
+space complexity: relationship bteween input size and spacee occupied
+
+              |heap(object creation)
+              |
+ memory/space=|
+              | 
+              |stack(function)
+
+
+
+
+space complexity= auxilary space ( extra space)ocupied by variable or array

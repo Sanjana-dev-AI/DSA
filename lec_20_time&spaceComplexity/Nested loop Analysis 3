@@ -1,0 +1,11 @@
+// some k<n
+for(int i=0;i<n;i=i+k)
+{
+  for(int j=i+1;j<=k;j++)
+  // constat work
+}
+n=50,k=5
+outer loop run =n/k
+inner loop run or work=k
+k*n/k 
+TC= O(n)

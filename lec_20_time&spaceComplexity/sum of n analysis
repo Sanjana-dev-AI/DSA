@@ -1,0 +1,12 @@
+static int sum(int n){
+  if(n==0)
+  {
+    return 0;
+  }
+  return  n+sum(n-1)
+}
+n=5
+1. 5+4call,3call,2call,1call,0call
+
+time complexity=O(n)
+space complexity=O(n)
