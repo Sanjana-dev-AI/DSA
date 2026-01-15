@@ -1,0 +1,12 @@
+public static int power2 (int a, int n){
+  if(n==0){
+    int halfpower= power2(a,a/2)*power2(a,a/2);
+    if(n/%2!=0)
+      //a is odd
+      return A*halfpowersq
+
+    
+
+  }
+  return halfpowersq
+}
