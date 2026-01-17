@@ -6,7 +6,12 @@
       list.add(2);
       list.add(3);
       System.out.println(list.size());
+      for( int i=0;i<list.size();i++)
+      {
+        System.out.print(list.get(i)+" ");
 
+      }
+System.out.println();
     }
 
  }
