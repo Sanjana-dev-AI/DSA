@@ -41,9 +41,7 @@ public class Firstadd {
     }
 
     public static void main(String args[]) {
-        Firstadd ll = new Firstadd();   // ✅ class name fixed
-
-        ll.addFirst(1);
+        Firstadd ll = new Firstadd();   
         ll.addFirst(4);
         ll.addFirst(10);
 
