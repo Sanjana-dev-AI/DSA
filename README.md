@@ -28,15 +28,12 @@ This repository contains my **Data Structures & Algorithms (DSA)** practice focu
 - Print last element of a char array 
 - Print middle element of a char array, the array, and a string.
 - Print all consonants from a char array, then display the array and a string
-- Print elements at even indices from a char array with their    positions
+- Print elements at even indices from a char array with their positions
 ---
 =======
- 1.Strings 
- 2.Bit_Manupulation
- 3.class &object
- **Language:** Java  
+ 
 
----
+
 ## Problems Covered
 1.String(12)
 - concatnation
@@ -90,25 +87,8 @@ This repository contains my **Data Structures & Algorithms (DSA)** practice focu
 - Question_17 (9 mcq )
 
 
----
 
 
-##  Goal
-=======
-## 🧠 Problems Covered
-
-- String Input & Output
-- String Length
-- String Indexing
-- String Concatenation
-- Palindrome Check
-- Maximum String
-- Substring
-- String Functions
-- Path Handling using String
-- Multiple String Practice Programs
-
----
 
 ---
 

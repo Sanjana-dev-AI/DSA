@@ -1,4 +1,4 @@
-public class DeleteLast {
+public class FindAndRemoveNthNodeFromEnd {
 
     // Node class
     public static class Node {
@@ -14,51 +14,79 @@ public class DeleteLast {
     public static Node head;
     public static Node tail;
     public static int size;
-// add first method (ERROR FIX)
-public void addFirst(int data) {
-    Node newNode = new Node(data);
-    size++;
 
-    if (head == null) {
-        head = tail = newNode;
-        return;
+    // add first method (ERROR FIX)
+    public void addFirst(int data) {
+        Node newNode = new Node(data);
+        size++;
+
+        if (head == null) {
+            head = tail = newNode;
+            return;
+        }
+
+        newNode.next = head;
+        head = newNode;
     }
 
-    newNode.next = head;
-    head = newNode;
-}
+    // remove last
+    public int removeLast() {
+        if (size == 0) {
+            System.out.println("ll is empty");
+            return Integer.MIN_VALUE;
+        } else if (size == 1) {
+            int val = head.data;
+            head = tail = null;
+            size = 0;
+            return val;
+        }
 
-//remove last
-public int removeLast(){
-  if(size==0){
-    System.out.println("ll is empty");
-    return Integer.MIN_VALUE;
-  }
-  else if(size==1){
-    int val=head.data;
-    head=tail=null;
-    size=0;;
-    return val;
-  }
-  // prev:i=size-
-  Node prev=head;
-  for(int i=0;i<size-2;i++){
-    prev=prev.next;
-  }
-  int val=prev.next.data;// tail.data
-prev.next=tail;
-tail=prev;
-size--;
-return val;
-}
+        // prev: i = size - 2
+        Node prev = head;
+        for (int i = 0; i < size - 2; i++) {
+            prev = prev.next;
+        }
 
+        int val = prev.next.data; // tail.data
+        prev.next = null;
+        tail = prev;
+        size--;
+        return val;
+    }
 
-// remove element from end
-public void deleteNthFromEnd(){
-  //calculate
-}
+    // remove element from end
+    public void deleteNthFromEnd(int n) { // added n as parameter
+        // calculate size
+        int sz = 0;
+        Node temp = head;
+        while (temp != null) {
+            temp = temp.next;
+            sz++;
+        }
 
-// print linked list
+        if (n == sz) {
+            head = head.next;
+            size--;
+            return; // removeFirst
+        }
+
+        // sz - n
+        int i = 1;
+        int iToFind = sz - n;
+        Node prev = head;
+        while (i < iToFind) {
+            prev = prev.next;
+            i++;
+        }
+
+        prev.next = prev.next.next;
+        if (prev.next == null) {
+            tail = prev;
+        }
+        size--;
+    }
+
+    // print linked list
     public void printList() {
         Node temp = head;
         while (temp != null) {
@@ -67,15 +95,17 @@ public void deleteNthFromEnd(){
         }
         System.out.println("null");
     }
+public static void main(String args[]) {
+    FindAndRemoveNthNodeFromEnd ll = new FindAndRemoveNthNodeFromEnd();
 
-    public static void main(String args[]) {
-       DeleteLast  ll = new DeleteLast ();   //  class name fixed
+    ll.addFirst(1);
+    ll.addFirst(4);
 
+    System.out.print("Original list: ");
+    ll.printList();
 
-        ll.addFirst(1);
-        ll.addFirst(4);
-        ll.removeLast ();
-
-        ll.printList();
-    }
+    ll.deleteNthFromEnd(1); // delete last node
+    System.out.print("After deleting 1st from end: ");
+    ll.printList();
+}
 }
