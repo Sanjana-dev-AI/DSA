@@ -11,8 +11,8 @@ class detectCycle{
         }
     }
 
-    public static Node head;
-    public static Node tail;
+public static Node head;
+public static Node tail;
 public  static boolean isCycle(){
   Node slow=head;
   Node fast=head;

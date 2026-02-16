@@ -1,4 +1,4 @@
-public class FindAndRemoveNthNodeFromEnd {
+public class Palidrom {
 
     // Node class
     public static class Node {
@@ -14,22 +14,54 @@ public class FindAndRemoveNthNodeFromEnd {
     public static Node head;
     public static Node tail;
     public static int size;
-//slow fast approach
-public Node FindMid(Node head){// 
-  Node slow=head;
-  Node fast=head;
-  while(fast!=null&& fast.next!=null){
-    slow=slow.next;//+1
-    fast.next.next;//+2
-  }
-  return slow;
-}
-    public boolean palidrom(){
-      //
+
+    // slow-fast approach to find mid
+    public Node findMid(Node head) {
+        Node slow = head;
+        Node fast = head;
+
+        while (fast != null && fast.next != null) {
+            slow = slow.next;       // +1
+            fast = fast.next.next; // +2
+        }
+        return slow;
     }
 
+    public boolean checkPalidrom() {
+        if (head == null || head.next == null) {
+            return true;
+        }
 
-    // add first method (ERROR FIX)
+        // step 1: find mid
+        Node midNode = findMid(head);
+
+        // step 2: reverse second half
+        Node prev = null;
+        Node curr = midNode;
+        Node next;
+
+        while (curr != null) {
+            next = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = next;
+        }
+
+        Node right = prev; // right half head
+        Node left = head;  // left half head
+
+        // step 3: compare
+        while (right != null) {
+            if (left.data != right.data) {
+                return false;
+            }
+            left = left.next;
+            right = right.next;
+        }
+        return true;
+    }
+
+    // add first
     public void addFirst(int data) {
         Node newNode = new Node(data);
         size++;
@@ -55,24 +87,23 @@ public Node FindMid(Node head){//
             return val;
         }
 
-        // prev: i = size - 2
         Node prev = head;
         for (int i = 0; i < size - 2; i++) {
             prev = prev.next;
         }
 
-        int val = prev.next.data; // tail.data
+        int val = prev.next.data;
         prev.next = null;
         tail = prev;
         size--;
         return val;
     }
 
-    // remove element from end
-    public void deleteNthFromEnd(int n) { // added n as parameter
-        // calculate size
+    // delete nth node from end
+    public void deleteNthFromEnd(int n) {
         int sz = 0;
         Node temp = head;
+
         while (temp != null) {
             temp = temp.next;
             sz++;
@@ -81,13 +112,13 @@ public Node FindMid(Node head){//
         if (n == sz) {
             head = head.next;
             size--;
-            return; // removeFirst
+            return;
         }
 
-        // sz - n
         int i = 1;
         int iToFind = sz - n;
         Node prev = head;
+
         while (i < iToFind) {
             prev = prev.next;
             i++;
@@ -100,7 +131,7 @@ public Node FindMid(Node head){//
         size--;
     }
 
-    // print linked list
+    // print list
     public void printList() {
         Node temp = head;
         while (temp != null) {
@@ -109,17 +140,17 @@ public Node FindMid(Node head){//
         }
         System.out.println("null");
     }
-public static void main(String args[]) {
-    FindAndRemoveNthNodeFromEnd ll = new FindAndRemoveNthNodeFromEnd();
 
-    ll.addFirst(1);
-    ll.addFirst(4);
+    public static void main(String args[]) {
+        Palidrom ll = new Palidrom();
 
-    System.out.print("Original list: ");
-    ll.printList();
+        ll.addFirst(1);
+        ll.addFirst(4);
+        ll.addFirst(1);
 
-    ll.deleteNthFromEnd(1); // delete last node
-    System.out.print("After deleting 1st from end: ");
-    ll.printList();
-}
+        System.out.print("Original list: ");
+        ll.printList();
+
+        System.out.println("Is Palindrome: " + ll.checkPalidrom());
+    }
 }
