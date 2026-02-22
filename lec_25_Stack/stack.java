@@ -1,18 +1,20 @@
-// operation in stack
-// 1.push o(1)
-// 2.pop o(1)
-// 3.peek o(1)
-// 4.isEmpty o(1)
-// 5.size o(1)
-// 6.display o(n)
+// Stack implementation using Array
+// Time Complexity:
+// push()  -> O(1)
+// pop()   -> O(1)
+// peek()  -> O(1)
+// isEmpty()-> O(1)
+// size()  -> O(1)
+// display()-> O(n)
 
-class Stack {
+
+class stack {
     private int maxSize;
     private int[] stackArray;
     private int top;
 
     // Constructor
-    public Stack(int size) {
+    public stack(int size) {
         maxSize = size;
         stackArray = new int[maxSize];
         top = -1;
@@ -21,7 +23,7 @@ class Stack {
     // Push operation
     public void push(int value) {
         if (isFull()) {
-            System.out.println("Stack Overflow");
+            System.out.println("Stack Overflow! Cannot push " + value);
             return;
         }
         stackArray[++top] = value;
@@ -30,8 +32,7 @@ class Stack {
     // Pop operation
     public int pop() {
         if (isEmpty()) {
-            System.out.println("Stack Underflow");
-            return -1;
+            throw new RuntimeException("Stack Underflow!");
         }
         return stackArray[top--];
     }
@@ -39,33 +40,43 @@ class Stack {
     // Peek operation
     public int peek() {
         if (isEmpty()) {
-            System.out.println("Stack is Empty");
-            return -1;
+            throw new RuntimeException("Stack is Empty!");
         }
         return stackArray[top];
     }
 
     // Check if empty
     public boolean isEmpty() {
-        return (top == -1);
+        return top == -1;
     }
 
     // Check if full
     public boolean isFull() {
-        return (top == maxSize - 1);
+        return top == maxSize - 1;
+    }
+
+    // Size of stack
+    public int size() {
+        return top + 1;
     }
 
     // Display stack
     public void display() {
+        if (isEmpty()) {
+            System.out.println("Stack is Empty");
+            return;
+        }
+
+        System.out.print("Stack elements: ");
         for (int i = top; i >= 0; i--) {
             System.out.print(stackArray[i] + " ");
         }
         System.out.println();
     }
 
-    // Main method (testing)
+    // Main method
     public static void main(String[] args) {
-        Stack s = new Stack(5);
+        stack s = new stack(5);
 
         s.push(10);
         s.push(20);
@@ -75,5 +86,6 @@ class Stack {
 
         System.out.println("Popped: " + s.pop());
         System.out.println("Top element: " + s.peek());
+        System.out.println("Size: " + s.size());
     }
 }
