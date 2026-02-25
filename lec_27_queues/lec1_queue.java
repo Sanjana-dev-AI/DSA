@@ -1,6 +1,4 @@
 class lec1_queue{
-
-
   static class queue{
     static int arr[];
     static int size;
@@ -13,8 +11,6 @@ class lec1_queue{
     public static boolean isEmpty(){
       return rear==-1;
     }
-
-
 
   }
   public static void main(String args[]){
