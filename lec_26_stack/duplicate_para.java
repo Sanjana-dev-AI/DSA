@@ -33,7 +33,7 @@ class duplicate_para {
 
     public static void main(String[] args) {
         String str = "(a+b)*(c-d)";
-        String str1 = "((a+b)+(c-d))";
+        String str1 = "(((a+b)+(c-d)))";
 
         System.out.println(isvalid(str));   // false
         System.out.println(isvalid(str1));  // false
