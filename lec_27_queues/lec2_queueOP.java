@@ -21,7 +21,28 @@ class lec2_queueOP {
       rear=rear+1;
       arr[rear]=data;
     }
-
+// remove function
+    public static int remove(){
+      if(isEmpty()){
+        System.out.println("queue is empty");
+        return -1;
+      }
+      int front=arr[0];
+      // shift all elements to the left
+      for(int i=0; i<rear; i++){
+        arr[i]=arr[i+1];
+      }
+      rear=rear-1;
+      return front;
+    }
+    // peek function
+    public static int peek(){
+      if(isEmpty()){
+        System.out.println("queue is empty");
+        return -1;
+      }
+      return arr[0];
+    }
 
   }
   public static void main(String args[]){
@@ -34,5 +55,14 @@ class lec2_queueOP {
     for(int i=0; i<=q.rear; i++){
       System.out.print(q.arr[i]+" ");
     }
+    System.out.println();
+    System.out.println("Removed element: "+q.remove());
+    System.out.println("Elements in queue after removal:");
+    for(int i=0; i<=q.rear; i++){
+      System.out.print(q.arr[i]+" ");
+    }
+    System.out.println();
+    System.out.println("Peek element: "+q.peek());
+    
   }
 }
