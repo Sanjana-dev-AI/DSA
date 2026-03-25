@@ -33,6 +33,6 @@ public class BinaryTree {
 
         Node root = BuildTree(nodes);
 
-        System.out.println(root.data); // Output: 1
+        System.out.println(root.data);
     }
 }
