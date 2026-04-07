@@ -10,8 +10,6 @@ public class K_level{
             this.right=null;
         }
     }
-
-    // Original method
     public static void printKLevel(Node root, int level,int k){
       if(root==null){
         return;
