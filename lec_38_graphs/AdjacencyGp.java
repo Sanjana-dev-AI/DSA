@@ -1,18 +1,65 @@
 import java.util.*;
-public class AdjacencyGp{
-  static class Edges{
-    int src;
-    int dest;
-    int wt;
-    public Edge(int s,int d, int w){
-      this.src=s;
-      this.dest=d;
-      this.wt=w;
+
+public class AdjacencyGp {
+
+    static class Edges {
+        int src;
+        int dest;
+        int wt;
+
+        public Edges(int s, int d, int w) {
+            this.src = s;
+            this.dest = d;
+            this.wt = w;
+        }
     }
-  }
-public static void main(String args[]){
-  int v=5;
-  //int arr[][]=new int[v][v];
-  ArrayList<Edges> graph=new ArrayList<>(v);
-}
+
+    public static void main(String args[]) {
+
+        int v = 5;
+
+        ArrayList<Edges>[] graph = new ArrayList[v];
+
+        // initialize arraylist
+        for (int i = 0; i < v; i++) {
+            graph[i] = new ArrayList<>();
+        }
+
+        // at 0 vertex
+        graph[0].add(new Edges(0, 1, 5));
+
+        // 1 vertex
+        graph[1].add(new Edges(1, 0, 5));
+        graph[1].add(new Edges(1, 2, 3));
+        graph[1].add(new Edges(1, 3, 3));
+
+        // 2 vertex
+        graph[2].add(new Edges(2, 1, 1));
+        graph[2].add(new Edges(2, 3, 1));
+        graph[2].add(new Edges(2, 4, 4));
+
+        // 3 vertex
+        graph[3].add(new Edges(3, 1, 3));
+        graph[3].add(new Edges(3, 2, 1));
+
+        // 4 vertex
+        graph[4].add(new Edges(4, 2, 2));
+        // 2's neighbour
+        for (int i = 0; i < graph[2].size(); i++) {
+            Edges e = graph[2].get(i);
+            System.out.println(e.dest);
+        }
+
+        // print graph
+        for (int i = 0; i < v; i++) {
+
+            for (int j = 0; j < graph[i].size(); j++) {
+
+                Edges e = graph[i].get(j);
+
+                System.out.println(
+                        e.src + " -> " + e.dest + " wt = " + e.wt);
+            }
+        }
+    }
 }
