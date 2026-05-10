@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Breadth_first_search {
+public class CycleDetected {
 
     static class Edges {
         int src;
@@ -52,6 +52,48 @@ public class Breadth_first_search {
         graph[6].add(new Edges(6, 5, 1));
     }
 
+    // detected cycle in graph
+    public static void detectCycle(ArrayList<Edges>[] graph) {
+
+        boolean vis[] = new boolean[graph.length];
+
+        for (int i = 0; i < graph.length; i++) {
+
+            if (!vis[i]) {
+
+                if (detectCycleUtil(graph, vis, i, -1)) {
+
+                    System.out.println("cycle is detected");
+                    return;
+                }
+            }
+        }
+
+        System.out.println("cycle is not detected");
+    }
+public static boolean detectCycleUtil(ArrayList<Edges>[] graph, boolean vis[], int curr, int parent){
+  vis[curr]=true;
+  for(int i=0;i<graph[curr].size();i++){
+    Edges e=graph[curr].get(i);
+    //case1 if vertex is not visited
+    if(!vis[e.dest]){
+      if(detectCycleUtil(graph, vis, e.dest, curr)){
+        return true;
+      }
+    }//case2 if vertex is visited and it is not parent
+    else if(e.dest!=parent){
+      return true;
+    }
+  }
+//case3 if vertex is visited and it is parent then we will ignore it and continue
+
+  return false;
+
+
+    
+}
+
+
     // BFS
     public static void bfs(ArrayList<Edges>[] graph) {
 
@@ -79,7 +121,8 @@ public class Breadth_first_search {
             }
         }
     }
-public  static void dfs(ArrayList<Edges>[] graph, int curr, boolean vis[]) {
+
+    public static void dfs(ArrayList<Edges>[] graph, int curr, boolean vis[]) {
 
         System.out.print(curr + " ");
         vis[curr] = true;
@@ -93,6 +136,7 @@ public  static void dfs(ArrayList<Edges>[] graph, int curr, boolean vis[]) {
             }
         }
     }
+
     public static void main(String args[]) {
 
         int v = 7;
@@ -102,7 +146,11 @@ public  static void dfs(ArrayList<Edges>[] graph, int curr, boolean vis[]) {
         createGraph(graph);
 
         bfs(graph);
+
         System.out.println();
+
+        detectCycle(graph);
+
         boolean vis[] = new boolean[graph.length];
     }
 }
