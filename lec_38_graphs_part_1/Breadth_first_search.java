@@ -104,7 +104,5 @@ public  static void dfs(ArrayList<Edges>[] graph, int curr, boolean vis[]) {
         bfs(graph);
         System.out.println();
         boolean vis[] = new boolean[graph.length];
-        dfs(graph, 0, vis);
-        
     }
 }
