@@ -1,0 +1,1 @@
+System.out.println(knapsackTabu(val, wt, W));

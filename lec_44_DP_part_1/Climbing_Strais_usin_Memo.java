@@ -1,0 +1,22 @@
+public  class Climbing_Strais_usin_Memo{
+  public static int climbStairs(int n,int f[])
+  {
+    if(n==0){
+      return 1;
+    }
+    if(n<0){
+      return 0;
+    }
+    if(f[n]!=0){
+      return f[n];
+    }
+    f[n]=climbStairs(n-1,f)+climbStairs(n-2,f);
+    return f[n];
+  }
+  public static void main(String args[]){
+    int n=4;
+    int f[]=new int[n+1];//0 0 0
+  
+    System.out.println(climbStairs(n,f));
+  }
+}
