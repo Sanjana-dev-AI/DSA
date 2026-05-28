@@ -15,7 +15,7 @@ public class CreationST {
         int mid = (start + end) / 2;
         int left = buildST(num, 2 * i + 1, start, mid);
         int right = buildST(num, 2 * i + 2, mid + 1, end);
-        tree[i] = Math.min(left, right);
+        tree[i] = tree[2*i+1]+tree[2*i+2];
         return tree[i];
     }
 
