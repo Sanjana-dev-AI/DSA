@@ -33,7 +33,7 @@ public class CreationST {
         }
         // Partial overlap
         else {
-            int mid = (si + sj) / 2
+            int mid = (si + sj) / 2;
             int left = getSumUtil(2 * i + 1, si, mid, qi, qj);
             int right = getSumUtil(2 * i + 2, mid + 1, sj, qi, qj);
             return left + right;
@@ -43,6 +43,25 @@ public class CreationST {
         int n = num.length;
         return getSumUtil(0, 0, n - 1, qi, qj);
     }
+public static void updateUtil(int i,int si,int sj,int idx,int diff){
+    if(idx>sj || idx<si){
+        return;
+    }
+    tree[i]=tree[i]+diff;
+    if(si!=sj){
+        int mid=(si+sj)/2;
+        updateUtil(2*i+1,si,mid,idx,diff); // left child
+        updateUtil(2*i+2,mid+1,sj,idx,diff);// right child
+    }
+}
+public static void update(int num[],int idx,int newVal){
+    int n=num.length;
+    int diff=newVal-num[idx];
+    num[idx]=newVal;
+    updateUtil(0,0,n-1,idx,diff);// segment tree update
+
+}
+
     public static void main(String args[]) {
         int num[] = {1, 2, 3, 4, 5, 6, 7, 8};
         int n = num.length;
@@ -52,6 +71,8 @@ public class CreationST {
             System.out.print(tree[i] + " ");
         }
         System.out.println();
+        System.out.println(getSum(num, 2, 5));
+        update(num, 2, 2);
         System.out.println(getSum(num, 2, 5));
     }
 }
