@@ -9,6 +9,7 @@ public class Pattern{
         counter++;
       }
       System.out.println();
+      
     }
   }
 }
