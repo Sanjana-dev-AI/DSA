@@ -1,5 +1,5 @@
 class stringCompression{
-  public static  CompressionStr(String str){
+  public static void CompressionStr(String str){
     
   }
 }

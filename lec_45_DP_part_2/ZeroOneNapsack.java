@@ -32,8 +32,8 @@ public class ZeroOneNapsack{
   }
 
   public static int knapsackTabu(int val[],int wt[],int W){
-  int n = val.length
-  int dp[][] = new int[n+1][W+1]
+  int n = val.length;
+  int dp[][] = new int[n+1][W+1];
   for(int i=0;i<dp.length;i++){
     dp[i][0]=0;
   }

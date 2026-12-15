@@ -1,4 +1,4 @@
-public class 2_Linkedlist{
+public class Linkedlist{
   public static class Node{
     int data;
     Node next;
@@ -12,7 +12,7 @@ public class 2_Linkedlist{
   //make a methode for add linkedlist
   
   public static void main(String args[]){
-    LinkedList ll=new LinkedList();
+    Linkedlist ll=new Linkedlist();
    
 
   }
