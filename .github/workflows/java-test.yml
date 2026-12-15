@@ -1,40 +1,35 @@
 
-name: Java DSA Automatic Testing
-
-on:
-  push:
-    branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
-
-jobs:
-  java-compile:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-
-      - name: Setup Java
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '25'
-
-      - name: Check Java Version
-        run: java -version
-
-      - name: Compile All Java Files
+      - name: Compile Java Files Independently
+        shell: bash
         run: |
           mkdir -p out
-          find . -name "*.java" \
-            -not -path "./.git/*" > sources.txt
+          failed=0
+          total=0
 
-          if [ ! -s sources.txt ]; then
-            echo "No Java files found!"
+          while IFS= read -r file; do
+            total=$((total + 1))
+
+            echo "Checking: $file"
+
+            output_dir="out/$total"
+            mkdir -p "$output_dir"
+
+            if ! javac -proc:none -sourcepath "" \
+              -d "$output_dir" "$file"; then
+              echo "FAILED: $file"
+              failed=$((failed + 1))
+            fi
+
+          done < <(find . -name "*.java" \
+            -not -path "./.git/*" \
+            -not -path "./out/*" \
+            -not -name "tempCodeRunnerFile.java")
+
+          echo "Total files: $total"
+          echo "Failed files: $failed"
+
+          if [ "$failed" -gt 0 ]; then
             exit 1
           fi
-
-          javac -d out @sources.txt
 
           echo "All Java files compiled successfully!"
