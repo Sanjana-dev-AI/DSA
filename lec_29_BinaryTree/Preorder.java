@@ -30,9 +30,9 @@ public class Preorder {
         return newNode;
     }
 
-    public static int preorder(Node root) {
+    public static void preorder(Node root) {
         if (root == null) {
-            return -1;
+            return;
         }
 
         System.out.print(root.data + " ");

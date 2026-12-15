@@ -1,4 +1,4 @@
-public class RodCutting{
+public class Rod_Cutting{
   public static int cutRod(int length[],int price[],  int totalLengthofrod) {
     int dp[][]=new int[length.length+1][totalLengthofrod+1];
     int n=length.length;

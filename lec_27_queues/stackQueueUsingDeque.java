@@ -1,5 +1,5 @@
 import java.util.*;
-public class stackUsingDeque{
+public class stackQueueUsingDeque{
   static class stack{
     Deque<Integer> dq=new LinkedList<>();
     public void push(int data){

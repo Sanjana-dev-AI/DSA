@@ -1,7 +1,7 @@
 class Que5{
   public static void main(String args[]){
-    Vehicle v= new Car();
-    v.print1();// it have not  print1 it have only print funtion
+    Car v= new Car();
+    v.print1();
     Vehicle v1 =new Vehicle();
     v1.print();
 

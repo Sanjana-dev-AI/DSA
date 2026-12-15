@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-public class CreationST {
+public class CreationSTree {
 
     static int tree[];
 

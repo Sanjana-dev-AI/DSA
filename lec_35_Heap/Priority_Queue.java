@@ -1,7 +1,8 @@
+import java.util.Comparator;
 import java.util.PriorityQueue;
 class Priority_Queue{
   public static void main(String args[]){
-   PriorityQueue<Integer> pq=new PriorityQueue<>(comparator.reverseOrder());// comparator.reverseOrder() it is used for reverse the logic and comparator is used for compare the items 
+   PriorityQueue<Integer> pq=new PriorityQueue<>(Comparator.reverseOrder());
    pq.add(4);
    pq.add(2);
    pq.add(1);

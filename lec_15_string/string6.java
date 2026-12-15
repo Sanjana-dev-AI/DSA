@@ -22,9 +22,9 @@ class String6{
 
 
 // java is immutable
-    String str1=new String("sanjana");
+    String str3=new String("sanjana");
     String str2=new String("sanjana");
-    System.out.print(str1);
+    System.out.print(str3);
     System.out.print(str2);
   }
 }
